@@ -10,11 +10,11 @@ As with the assignments, run cmake and use your favorite IDE or text editor to e
 
 Run the application with `./src/app/rbsim_app` and you should see something like this:
 
-![hello-robot](/home/moritz/code/cmm20/final-project.wiki/hello-robot.png)
+![hello-robot](hello-robot.png)
 
 Toggle the play button (or hit the space bar) and after 2s or so, the hexapod should be standing:
 
-![hello-robot-2](/home/moritz/code/cmm20/final-project.wiki/hello-robot-2.png)
+![hello-robot-2](hello-robot-2.png)
 
 You have successfully run the simulation! 
 
@@ -22,7 +22,7 @@ You have successfully run the simulation!
 
 Click on "my UI" and you will see some examples on how to use ImGui and display and change variables:
 
-![hello-robot-3](/home/moritz/code/cmm20/final-project.wiki/hello-robot-3.png)
+![hello-robot-3](hello-robot-3.png)
 
 Checkout the code to create this UI at the end of the method `App::drawImGui` (file `src/app/app.h`, search for "my UI"). For example, to create an input field for a double, just use this:
 
