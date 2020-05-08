@@ -2,7 +2,15 @@
 
 ### Build
 
-As with the assignments, run cmake and use your favorite IDE or text editor to edit and compile the code. If you are in a group, then decide on which repository you want to use and invite your collaborators. You can do this in the Github web interface: Settings - Manage Access.
+As with the assignments, run cmake and use your favorite IDE or text editor to edit and compile the code.
+
+On Unix:
+```
+cd /path/to/your/repo
+mkdir build && cd build
+cmake -DCMAKE_BUILD_TYPE=Release -DFETCHCONTENT_QUIET=OFF ..
+make
+```
 
 > The thirdparty libraries used in the starter code are downloaded through cmake's "FetchContent". Depending on the speed of your internet connection, running the cmake command might take longer. To view the progress of the downloads, run cmake with `cmake -DFETCHCONTENT_QUIET=OFF ..`.
 
